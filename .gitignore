@@ -1,0 +1,18 @@
+# 仿真输出 / 结果（不要进仓库）
+runs/
+post/
+atrium_*/
+
+
+*.igb
+*.case
+*.ens
+*.vtu
+*.pvtu
+*.xdmf
+*.h5
+*.dat
+
+# Python 缓存
+__pycache__/
+*.pyc
